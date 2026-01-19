@@ -1,0 +1,83 @@
+/* ================== RESPONSIVE STYLES ================== */
+
+/* ================== HEADER SECTION START ================== */
+.navbar {
+    flex-direction: ROW;
+    padding: 10px 15px;
+}
+.nav-links {
+    flex-direction: row;
+    
+} 
+/* ================== HEADER SECTION END ================== */
+
+/* ===================HERO SECTION START=====================*/
+.hero-text h1 {
+    font-size: 24px;
+}
+.hero-text p {
+    font-size: 12px;
+}
+.hero .buttons {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+/* ===================HERO SECTION END=====================*/
+
+/* ===================ABOUT SECTION START=====================*/
+.about{
+    flex-direction: column;
+    text-align: center;
+    padding: 5px;
+}
+.about-image{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 15px;
+}
+.about-content{
+    max-width: 100px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.about-content h2{
+    font-size: 22px;
+}
+/* ===================ABOUT SECTION END=====================*/
+/* ===================some fact section start=====================*/
+.facts{
+    height: 100%; 
+}
+/* ===================some fact section start=====================*/
+/* ===================MENU SECTION START=====================*/
+.menu-card img {
+    width: 140px;
+    height: 140px;
+}
+/* ===================MENU SECTION START=====================*/
+/* ===================Testimonials SECTION start=====================*/
+/* .page-content h2 {
+    font-size: 18px;
+} */
+/* ===================Testimonials SECTION END=====================*/
+/* ===================Gallery SECTION START=====================*/
+.hex {
+    width: 120px;
+    height: 140px;
+}
+/* ===================Gallery SECTION END=====================*/
+/* ===================CONTACT SECTION START=====================*/
+.contact-wrapper {
+    flex-direction: column;
+    gap: 20px;
+}
+/* ===================CONTACT SECTION END=====================*/
+/* ===================FOOTEER SECTION START=====================*/
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+}
+/* ===================FOOTEER SECTION END=====================*/
+
